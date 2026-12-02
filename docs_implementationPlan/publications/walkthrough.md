@@ -72,3 +72,9 @@ The Publications page has been fully implemented based on the v1 implementation 
 - **Headless Chrome (`1440×1400` / `1440×1200` desktop & `390px` iframe mobile over `python3 -m http.server 3011`):**
   - Visually inspected desktop screenshots (`pub_desktop.png`, `skills_desktop.png`) and mobile screenshot (`pub_mobile_390.png`).
   - Mobile overflow check returned zero horizontal overflow (`pub_scrollWidth: 390`, `pub_overflow: false`, `skills_scrollWidth: 390`, `skills_overflow: false`) and mobile progressive disclosure toggles `["▾ Show all 20", "▾ Show all 16"]`.
+
+## 2026-12-02 — Grants group
+- Added `Grants · 1` between Awards and Journals in `publications.html`, reusing the `.award-card` markup (so hover, entrance animation and the mobile "Show all N" collapse work unchanged).
+- Entry: Google Antigravity for Science (Google, 2026). Six months of highest-tier access to Gemini 4 Argon & Carbon for non-commercial research, Dec 2026 – Jun 2027. The source is the program's confirmation email of 2026-12-01.
+- Meta/OG/Twitter descriptions and the hidden `<h1>` now mention grants.
+- Checked with a headless Chrome 1440px screenshot and a 390px iframe (`scrollWidth` = 390, no overflow).

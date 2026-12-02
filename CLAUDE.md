@@ -13,7 +13,7 @@ The full project context lives in the manager prompt, which is imported below. R
 - **Phone changes must not alter desktop.** Every `mobile.css` rule goes inside `@media (max-width: 768px)`, and `mobile.js` exits above 768px.
 - **The HTML is the source of truth.** The CSVs in `content/` are stale.
 - **Don't invent bio, publication, or skill content.** Ask the user or use the CV.
-- **Keep the docs current.** After structural changes, update `Prompt/MANAGER_PROMPT.md` (and its Session Log) and this file if a rule changes.
+- **Keep the docs current.** After structural changes, update `Prompt/MANAGER_PROMPT.md` (and append to `Prompt/SESSION_LOG.md`) and this file if a rule changes.
 
 ## Commands
 
