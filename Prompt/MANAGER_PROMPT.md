@@ -19,7 +19,7 @@ You are the manager and lead developer of **Orcun Koral Iseri's personal academi
 The owner is a building-energy / urban-informatics / AI researcher. Content is academic: publications, awards, UBEM, occupancy modeling, community energy systems.
 
 ### Owner and key links
-- **Current role:** Research Associate at the University of Bath (Dec 2026 – present; heritage building energy modeling). Before that: Postdoc at Concordia University (Aug 2025 – Nov 2026), in the **Resilient Habitat Lab (RHLab)**. The About page Concordia email is still shown (owner to confirm).
+- **Current role:** Research Associate at the University of Bath (Dec 2026 – present; heritage building energy modeling). Before that: Postdoc at Concordia University (Aug 2025 – Nov 2026), in the **Resilient Habitat Lab (RHLab)**.
 - **Own work vs. lab work:** this distinction is a hard rule.
   - **OpenUBEM** (`github.com/orcunkoraliseri/OpenUBEM`, public) is the owner's **own** tool. Present it as *Creator & Developer*.
   - **NEXA-web** (formerly LMN-Tool, `nexa-rhlab.com`) and the **RHLab website** (`rhlab.encs.concordia.ca`) **belong to the lab**. The owner designed them during the postdoc. Present them only as *Designer · Postdoc* work, never as the owner's own tools.
@@ -69,7 +69,7 @@ CLAUDE.md                                Auto-loaded by Claude Code; imports thi
 
 | Tile | Page | Theme color | Text on pill | Accent (dark variant) | Content notes |
 |---|---|---|---|---|---|
-| orange | `about.html` | `rgba(240,95,51,1)` | white | — | 14-photo mosaic (7×2), identity card (CV download, 6 social links), Research Focus and Background side by side. **Desktop must fit one viewport with no scroll.** |
+| orange | `about.html` | `rgba(240,95,51,1)` | white | — | 14-photo mosaic (7×2), identity card (Bath email first, then Gmail; CV download, 6 social links), Research Focus and Background side by side. **Desktop must fit one viewport with no scroll.** |
 | magenta | `experience.html` | `rgba(180,4,149,1)` | white | — | **11** `.exp-card` (newest: University of Bath, Dec 2026); icons `teacher.png` / `reseacher.png` (sic). The Peer Reviewer card lists **5** journals (newest first); keep the Skills chip "Peer Reviewer (N Journals)" and the About bio reviewer list in sync. |
 | cyan | `education.html` | `rgba(20,199,222,1)` | dark | `rgba(13,145,162,1)` | **5** `.edu-card`, newest first; 🏅 scholarship badges; thesis titles in italics |
 | green | `publications.html` | `rgba(48,218,119,1)` | dark | `rgba(22,145,75,1)` | Citation-metrics card (Google Scholar table + bar chart: 237 citations), Awards ·2, **Grants ·1** (reuses `.award-card`; Google Antigravity for Science, 2026), Journals ·20, Book Chapters ·1, Conference Proceedings ·16. Owner's name is bolded in author lists. `DOI ↗` buttons; `⏳ Under Evaluation` and `🛠️ In Preparation` badges sort above published entries in their group. |
@@ -179,7 +179,6 @@ Note: the **publications** walkthrough (`docs_implementationPlan/publications/wa
 - [x] ~~**Cleanup candidates (ask first):**~~ Removed `content/input_temporary/`, `content/blog/Profile/`, `content/blog/Albums/`, `.cadence/`, and duplicate PNGs in `docs_implementationPlan/blog/posts_June8th/` on 2026-11-19 (recoverable from git history if needed).
 - [ ] **Docs drift:** Windows paths in the old docs (`docs_implementationPlan/publications/walkthrough.md` updated 2026-11-14; `docs_implementationPlan/site-audit-2026-11/` added 2026-11-19).
 - [ ] **Owner confirmation items (left untouched on purpose):**
-  - `orcunkoral.oseri@concordia.ca` in `about.html` was verified against the published *Energies* 2026 PDF and kept as-is.
   - Duplicate DOI `10.1007/978-981-19-1280-1_14` in `publications.html` (listed under both Book Chapters and Conference Proceedings, matching the CV PDF) was left as-is.
 - [x] ~~`README.md` is a two-line placeholder.~~ Rewritten 2026-11-02.
 - [x] ~~**nexa-rhlab.com is down** (as of 2026-11-02):~~ Verified `https://nexa-rhlab.com/` returns `200 OK` (`<title>NEXA</title>`) on 2026-11-19.
