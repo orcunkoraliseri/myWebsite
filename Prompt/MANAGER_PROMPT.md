@@ -3,7 +3,7 @@
 > **How to use:** At the start of a new session, paste:
 > `Read Prompt/MANAGER_PROMPT.md and act as the project manager for this site. Then: <your task>`
 >
-> Last full scan: **2026-11-19** · Last updated: **2026-12-02** (Grants group). If you change something structural, update the relevant section and add a line to `Prompt/SESSION_LOG.md`.
+> Last full scan: **2026-11-19** · Last updated: **2026-12-10** (Bath Research Associate card). If you change something structural, update the relevant section and add a line to `Prompt/SESSION_LOG.md`.
 
 ---
 
@@ -19,7 +19,7 @@ You are the manager and lead developer of **Orcun Koral Iseri's personal academi
 The owner is a building-energy / urban-informatics / AI researcher. Content is academic: publications, awards, UBEM, occupancy modeling, community energy systems.
 
 ### Owner and key links
-- **Current role:** Postdoc at Concordia University (Aug 2025 – present), in the **Resilient Habitat Lab (RHLab)**.
+- **Current role:** Research Associate at the University of Bath (Dec 2026 – present; heritage building energy modeling). Experience page also still lists the Concordia postdoc (Aug 2025 – present) in the **Resilient Habitat Lab (RHLab)**; About page still shows Concordia (not updated yet).
 - **Own work vs. lab work:** this distinction is a hard rule.
   - **OpenUBEM** (`github.com/orcunkoraliseri/OpenUBEM`, public) is the owner's **own** tool. Present it as *Creator & Developer*.
   - **NEXA-web** (formerly LMN-Tool, `nexa-rhlab.com`) and the **RHLab website** (`rhlab.encs.concordia.ca`) **belong to the lab**. The owner designed them during the postdoc. Present them only as *Designer · Postdoc* work, never as the owner's own tools.
@@ -70,7 +70,7 @@ CLAUDE.md                                Auto-loaded by Claude Code; imports thi
 | Tile | Page | Theme color | Text on pill | Accent (dark variant) | Content notes |
 |---|---|---|---|---|---|
 | orange | `about.html` | `rgba(240,95,51,1)` | white | — | 14-photo mosaic (7×2), identity card (CV download, 6 social links), Research Focus and Background side by side. **Desktop must fit one viewport with no scroll.** |
-| magenta | `experience.html` | `rgba(180,4,149,1)` | white | — | **10** `.exp-card`; icons `teacher.png` / `reseacher.png` (sic). The Peer Reviewer card lists **5** journals (newest first); keep the Skills chip "Peer Reviewer (N Journals)" and the About bio reviewer list in sync. |
+| magenta | `experience.html` | `rgba(180,4,149,1)` | white | — | **11** `.exp-card` (newest: University of Bath, Dec 2026); icons `teacher.png` / `reseacher.png` (sic). The Peer Reviewer card lists **5** journals (newest first); keep the Skills chip "Peer Reviewer (N Journals)" and the About bio reviewer list in sync. |
 | cyan | `education.html` | `rgba(20,199,222,1)` | dark | `rgba(13,145,162,1)` | **5** `.edu-card`, newest first; 🏅 scholarship badges; thesis titles in italics |
 | green | `publications.html` | `rgba(48,218,119,1)` | dark | `rgba(22,145,75,1)` | Citation-metrics card (Google Scholar table + bar chart: 237 citations), Awards ·2, **Grants ·1** (reuses `.award-card`; Google Antigravity for Science, 2026), Journals ·20, Book Chapters ·1, Conference Proceedings ·16. Owner's name is bolded in author lists. `DOI ↗` buttons; `⏳ Under Evaluation` and `🛠️ In Preparation` badges sort above published entries in their group. |
 | blue | `blog.html` | `rgba(53,152,219,1)` | white | — | **52** post cards, search box + year chips (2015–2026). Post pages use a 760px reading column. |
