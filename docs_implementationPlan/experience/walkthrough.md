@@ -27,3 +27,9 @@ The Experience page has been fully implemented based on the provided CV data and
 - Scroll down the new page to see the smooth entrance animations.
 - Hover over any card to see the interaction (lift + color shift).
 - Try resizing the window to see how nicely it adapts to mobile sizes.
+
+## Update 2026-12-10: University of Bath role
+- New top card: **Research Associate**, University of Bath, UK (Dec. 2026 – Present). It covers energy models of a Grade I listed heritage building in Bath, made with the building's users, to test low-carbon options. Focus pill: "Heritage Building Energy". Icon: `reseacher.png`.
+- The Concordia Postdoc card now ends Nov. 2026 instead of "Present".
+- 11 cards in total. Reused the existing `.exp-card` markup, so no CSS or JS changed.
+- Verified on the live site after the push.

@@ -23,3 +23,10 @@ I have successfully executed the v4 layout implementation plan to condense the "
 ### Manual Verification Performed
 - **Desktop View**: The entire layout (Mosaic → Identity → Background & Research Focus side-by-side) stays perfectly within a `1080p` monitor's viewport.
 - **Mobile View**: The flex row collapses into a column (`flex-direction: column`), allowing users on phones or tablets to scroll naturally. All functionality (CV download, Social links) works as expected.
+
+## Update 2026-12-10: moved to University of Bath
+- Hero title: "Research Associate | Building Physics & AI/ML for BEM/UBEM". Affiliation: "University of Bath, United Kingdom".
+- Contact: `oi310@bath.ac.uk` is listed first as the main academic email, with Gmail second. The Concordia email was removed.
+- Background bio: "After a postdoc at Concordia University in Montreal, I am now a Research Associate at the University of Bath." The NU framework sentence is now past tense ("At Concordia, I developed…").
+- Meta descriptions and JSON-LD (`jobTitle`, `affiliation`) were updated in `about.html` and `index.html`.
+- Verified with a 1440×900 headless Chrome screenshot: the page still fits one viewport with no scroll.

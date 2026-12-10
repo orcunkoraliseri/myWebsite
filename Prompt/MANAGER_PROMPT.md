@@ -3,7 +3,7 @@
 > **How to use:** At the start of a new session, paste:
 > `Read Prompt/MANAGER_PROMPT.md and act as the project manager for this site. Then: <your task>`
 >
-> Last full scan: **2026-11-19** · Last updated: **2026-12-10** (Bath Research Associate card). If you change something structural, update the relevant section and add a line to `Prompt/SESSION_LOG.md`.
+> Last full scan: **2026-11-19** · Last updated: **2026-12-10** (moved to University of Bath: Experience, About, landing, email). If you change something structural, update the relevant section and add a line to `Prompt/SESSION_LOG.md`.
 
 ---
 
@@ -20,6 +20,7 @@ The owner is a building-energy / urban-informatics / AI researcher. Content is a
 
 ### Owner and key links
 - **Current role:** Research Associate at the University of Bath (Dec 2026 – present; heritage building energy modeling). Before that: Postdoc at Concordia University (Aug 2025 – Nov 2026), in the **Resilient Habitat Lab (RHLab)**.
+- **Contact emails on the site:** `oi310@bath.ac.uk` (main academic, listed first) and `orcunkoraliseri@gmail.com`. The Concordia email was removed on 2026-12-10.
 - **Own work vs. lab work:** this distinction is a hard rule.
   - **OpenUBEM** (`github.com/orcunkoraliseri/OpenUBEM`, public) is the owner's **own** tool. Present it as *Creator & Developer*.
   - **NEXA-web** (formerly LMN-Tool, `nexa-rhlab.com`) and the **RHLab website** (`rhlab.encs.concordia.ca`) **belong to the lab**. The owner designed them during the postdoc. Present them only as *Designer · Postdoc* work, never as the owner's own tools.
@@ -165,6 +166,11 @@ Note: the **publications** walkthrough (`docs_implementationPlan/publications/wa
 - **New grant** (funding, compute/software access): add an `.award-card` under **Grants** in `publications.html` (after Awards), newest first, and bump `Grants · N`.
 - **New experience, education, or award:** add a card in the matching HTML following the existing markup and keep the order newest first. Group counts on publications are hard-coded (`· N`), so update them.
 - **New own tool or repo:** add a `.tool-card` under **My Tools** in `skills.html` and update the `· N` count. Take the description from the repo README, not from guesses. **New lab/postdoc platform:** add a `.contrib-card` under **Postdoc Design Work**.
+- **Job or affiliation change** (done for Bath on 2026-12-10). Update all of these together:
+  1. `experience.html`: new card on top; set an end date on the old "Present" card.
+  2. `about.html`: hero title, affiliation line, contact email, and the Background bio sentence about the current job.
+  3. `about.html` and `index.html`: the 3 meta descriptions each, plus `jobTitle` and `affiliation` in the JSON-LD.
+  4. Check that About still fits 1440×900 with no scroll.
 - **CV update:** replace `content/about me/CV/CV_OrcunKoralISERI_AC.pdf` and keep the same filename, or update the `href` in `about.html`.
 
 ---
@@ -178,6 +184,7 @@ Note: the **publications** walkthrough (`docs_implementationPlan/publications/wa
 - [x] ~~**Deploy and versioning:** no git in this folder.~~ Connected to `origin` (`orcunkoraliseri/myWebsite`) on 2026-11-02.
 - [x] ~~**Cleanup candidates (ask first):**~~ Removed `content/input_temporary/`, `content/blog/Profile/`, `content/blog/Albums/`, `.cadence/`, and duplicate PNGs in `docs_implementationPlan/blog/posts_June8th/` on 2026-11-19 (recoverable from git history if needed).
 - [ ] **Docs drift:** Windows paths in the old docs (`docs_implementationPlan/publications/walkthrough.md` updated 2026-11-14; `docs_implementationPlan/site-audit-2026-11/` added 2026-11-19).
+- [ ] **CV PDF may still show Concordia as the current job.** Replace it when the owner sends a new CV (§8).
 - [ ] **Owner confirmation items (left untouched on purpose):**
   - Duplicate DOI `10.1007/978-981-19-1280-1_14` in `publications.html` (listed under both Book Chapters and Conference Proceedings, matching the CV PDF) was left as-is.
 - [x] ~~`README.md` is a two-line placeholder.~~ Rewritten 2026-11-02.
