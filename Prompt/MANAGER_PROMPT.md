@@ -19,7 +19,7 @@ You are the manager and lead developer of **Orcun Koral Iseri's personal academi
 The owner is a building-energy / urban-informatics / AI researcher. Content is academic: publications, awards, UBEM, occupancy modeling, community energy systems.
 
 ### Owner and key links
-- **Current role:** Research Associate at the University of Bath (Dec 2026 – present; heritage building energy modeling). Experience page also still lists the Concordia postdoc (Aug 2025 – present) in the **Resilient Habitat Lab (RHLab)**; About page still shows Concordia (not updated yet).
+- **Current role:** Research Associate at the University of Bath (Dec 2026 – present; heritage building energy modeling). Before that: Postdoc at Concordia University (Aug 2025 – Nov 2026), in the **Resilient Habitat Lab (RHLab)**. The About page Concordia email is still shown (owner to confirm).
 - **Own work vs. lab work:** this distinction is a hard rule.
   - **OpenUBEM** (`github.com/orcunkoraliseri/OpenUBEM`, public) is the owner's **own** tool. Present it as *Creator & Developer*.
   - **NEXA-web** (formerly LMN-Tool, `nexa-rhlab.com`) and the **RHLab website** (`rhlab.encs.concordia.ca`) **belong to the lab**. The owner designed them during the postdoc. Present them only as *Designer · Postdoc* work, never as the owner's own tools.
