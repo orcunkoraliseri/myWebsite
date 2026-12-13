@@ -29,3 +29,4 @@ Add one line per working session: `YYYY-MM-DD — what changed — files touched
 - 2026-12-10 — About contact: Concordia email removed; `oi310@bath.ac.uk` added as the main academic email (listed first), Gmail second. Files: `about.html`, `Prompt/MANAGER_PROMPT.md`.
 - 2026-12-10 — Manager prompt: added contact emails to §1, a "Job or affiliation change" checklist to §8, and a backlog item for the possibly outdated CV PDF. Files: `Prompt/MANAGER_PROMPT.md`.
 - 2026-12-10 — Docs: Experience and About walkthroughs now record the Bath move. Files: `docs_implementationPlan/experience/walkthrough.md`, `docs_implementationPlan/about me/walkthrough.md`.
+- 2026-12-13 — Manager prompt: added §8a journal submission pipeline (snapshot of the GSSCanada 1J–10J tracker; source of truth stays local in `GSSCanada/PUBLICATION_SUBMISSIONS.md`). Files: `Prompt/MANAGER_PROMPT.md`.

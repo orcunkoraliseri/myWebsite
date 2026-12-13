@@ -3,7 +3,7 @@
 > **How to use:** At the start of a new session, paste:
 > `Read Prompt/MANAGER_PROMPT.md and act as the project manager for this site. Then: <your task>`
 >
-> Last full scan: **2026-11-19** · Last updated: **2026-12-10** (moved to University of Bath: Experience, About, landing, email). If you change something structural, update the relevant section and add a line to `Prompt/SESSION_LOG.md`.
+> Last full scan: **2026-11-19** · Last updated: **2026-12-13** (added §8a journal submission pipeline snapshot). If you change something structural, update the relevant section and add a line to `Prompt/SESSION_LOG.md`.
 
 ---
 
@@ -172,6 +172,32 @@ Note: the **publications** walkthrough (`docs_implementationPlan/publications/wa
   3. `about.html` and `index.html`: the 3 meta descriptions each, plus `jobTitle` and `affiliation` in the JSON-LD.
   4. Check that About still fits 1440×900 with no scroll.
 - **CV update:** replace `content/about me/CV/CV_OrcunKoralISERI_AC.pdf` and keep the same filename, or update the `href` in `about.html`.
+
+---
+
+## 8a. Journal submission pipeline (GSSCanada papers 1J–10J)
+
+**Source of truth:** `/Users/orcunkoraliseri/Desktop/GSSCanada/PUBLICATION_SUBMISSIONS.md` (local only, not in this repo). It holds each paper's full venue history, manuscript IDs, dates and open checks. This section is a snapshot of its current-status table; refresh it from the tracker, never the other way round. Rejection history stays in the local tracker only (this repo is public).
+
+Snapshot as of **2026-12-13**:
+
+| Paper | Title (short) | Current venue | Status |
+|---|---|---|---|
+| 1J | Canadian residential occupancy schedules, four time-use cycles, projection to 2025 | J. Building Performance Simulation | **Accepted** 2026-10-09 (DOI `10.1080/19401493.2026.2747903`; already on `publications.html`) |
+| 2J | Canadian residential electricity load shapes under 2030 at-home persistence scenarios | Energy and Built Environment | Being processed (ENBENV-D-26-00772, submitted 2026-11-29) |
+| 3J | Survey-based occupancy schedules in mixed-use towers | Energy Efficiency (Springer) | With editor since 2026-10-29 |
+| 4J | Residential occupancy without local time-use data | J. Building Engineering | Submitted 2026-12-08 (JBE-D-26-23137) |
+| 5J | Occupancy-aware EnergyPlus surrogate for two residential districts | Energy and Buildings | Under review (ENB-D-26-10025) |
+| 6J | Harmonised time-use diaries from nine countries in six UBEMs | Building Simulation | Submitted 2026-11-13 (BUIL-S-26-02271) |
+| 7J | Separating occupancy and weather in U.S. residential energy demand | Sci. & Tech. for the Built Environment | Resubmitted 2026-11-30, pending |
+| 8J | Home or office? Hybrid work day in two Canadian mixed-use towers | CISBAT 2027 (conference) | Abstract submitted 2026-10-25; decision Feb 2027; full paper due 2027-03-31 |
+| 9J | Block-interleaved language models for household activity schedule synthesis | Applied Intelligence (Springer) | Editorial assessment since 2026-12-08 (APIN-D-26-18796) |
+| 10J | (TMLR draft) | TMLR | Being submitted by the owner (2026-12-13) |
+
+**How the site uses it:**
+- When a paper turns **Accepted** in the tracker, run the §8 "Paper accepted" task for it.
+- Only add a new `⏳ Under Evaluation` entry to `publications.html` when the owner asks; never list venues, IDs or rejections on the public site.
+- When the tracker changes, update this table and its date in the same session; commit/push only when the owner asks.
 
 ---
 
