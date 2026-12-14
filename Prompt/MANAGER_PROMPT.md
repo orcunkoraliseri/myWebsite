@@ -3,7 +3,7 @@
 > **How to use:** At the start of a new session, paste:
 > `Read Prompt/MANAGER_PROMPT.md and act as the project manager for this site. Then: <your task>`
 >
-> Last full scan: **2026-11-19** · Last updated: **2026-12-13** (added §8a journal submission pipeline snapshot). If you change something structural, update the relevant section and add a line to `Prompt/SESSION_LOG.md`.
+> Last full scan: **2026-11-19** · Last updated: **2026-12-14** (CV refreshed for Bath; CV source location in §8). If you change something structural, update the relevant section and add a line to `Prompt/SESSION_LOG.md`.
 
 ---
 
@@ -171,7 +171,7 @@ Note: the **publications** walkthrough (`docs_implementationPlan/publications/wa
   2. `about.html`: hero title, affiliation line, contact email, and the Background bio sentence about the current job.
   3. `about.html` and `index.html`: the 3 meta descriptions each, plus `jobTitle` and `affiliation` in the JSON-LD.
   4. Check that About still fits 1440×900 with no scroll.
-- **CV update:** replace `content/about me/CV/CV_OrcunKoralISERI_AC.pdf` and keep the same filename, or update the `href` in `about.html`.
+- **CV update:** the editable source is `~/Desktop/Jobs/resources/CV_OrcunKoralISERI_AC.docx` (local only, not in this repo). Edit it, export to PDF with Microsoft Word (it must stay 2 pages), then copy the PDF over `content/about me/CV/CV_OrcunKoralISERI_AC.pdf` (same filename). The September 2026 version is kept next to it as `_backup_2026-09-16`.
 
 ---
 
@@ -210,7 +210,7 @@ Snapshot as of **2026-12-13**:
 - [x] ~~**Deploy and versioning:** no git in this folder.~~ Connected to `origin` (`orcunkoraliseri/myWebsite`) on 2026-11-02.
 - [x] ~~**Cleanup candidates (ask first):**~~ Removed `content/input_temporary/`, `content/blog/Profile/`, `content/blog/Albums/`, `.cadence/`, and duplicate PNGs in `docs_implementationPlan/blog/posts_June8th/` on 2026-11-19 (recoverable from git history if needed).
 - [ ] **Docs drift:** Windows paths in the old docs (`docs_implementationPlan/publications/walkthrough.md` updated 2026-11-14; `docs_implementationPlan/site-audit-2026-11/` added 2026-11-19).
-- [ ] **CV PDF may still show Concordia as the current job.** Replace it when the owner sends a new CV (§8).
+- [x] ~~**CV PDF may still show Concordia as the current job.**~~ CV refreshed 2026-12-14: Bath job and email, Concordia ended Nov. 2026, both 2026 papers listed as published.
 - [ ] **Owner confirmation items (left untouched on purpose):**
   - Duplicate DOI `10.1007/978-981-19-1280-1_14` in `publications.html` (listed under both Book Chapters and Conference Proceedings, matching the CV PDF) was left as-is.
 - [x] ~~`README.md` is a two-line placeholder.~~ Rewritten 2026-11-02.
